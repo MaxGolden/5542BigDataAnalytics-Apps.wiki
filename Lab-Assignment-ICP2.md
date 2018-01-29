@@ -5,5 +5,5 @@
 
 ## ResultsPics
 
-![1](imageWord/word1.png)
+![1](Source/imageWord/word1.png)
 
