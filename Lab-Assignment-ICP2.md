@@ -5,5 +5,5 @@
 
 ## ResultsPics
 
-![1](https://github.com/MaxGolden/Source/imageWord/word1.png)
+![1](imageWord/word1.png)
 
