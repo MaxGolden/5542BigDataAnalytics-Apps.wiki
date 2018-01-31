@@ -1,4 +1,4 @@
-# Welcome to Hongkun Jin Wiki ICE1 page
+# Welcome to Hongkun Jin Wiki ICE1(ICP1) page
 
 Name: Hongkun Jin / StudentID 16220459 / ClassID: 07 / TeamID: 3-2
 
