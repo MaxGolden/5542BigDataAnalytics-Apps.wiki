@@ -18,16 +18,16 @@ object SparkWordCount {
 
     val input=sc.textFile("input")
 
-    val fm1=input.flatMap(line=>line.split(" ")) //transformation
+    val fm1=input.flatMap(line=>line.split(" ")) //transformation: Use “ ” to separate words
 
-    val fm2=fm1.map(word=>(word, word.take(1)))  //transformation and action
+    val fm2=fm1.map(word=>(word, word.take(1)))  //transformation and action: To make every word a new row and use their first character as second row
 
-    val fm3=fm2.map(f => (f._2, f._1))           //transformation
+    val fm3=fm2.map(f => (f._2, f._1))           //transformation: Change the order of rows
 
-    val fm4=fm3.reduceByKey(_+","+_)             //action
+    val fm4=fm3.reduceByKey(_+","+_)             //action: Use reduceByKey set key-value
 
-    fm4.foreach(println(_))                      //action
-    fm4.saveAsTextFile("output")                 //action
+    fm4.foreach(println(_))                      //action: Print on current page
+    fm4.saveAsTextFile("output")                 //action: Save as a file
     }
 
 }
