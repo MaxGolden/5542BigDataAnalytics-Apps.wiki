@@ -31,7 +31,7 @@ object SparkWordCount {
 }
 
 ### Screenshot
-![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab1/Documentation/screenshot/code.png)
+![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab1/Documentation/screenshot/ori1.png)
 
-![2](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab1/Documentation/screenshot/code.png)
+![2](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab1/Documentation/screenshot/output1.png)
 ![3](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab1/Documentation/screenshot/code.png)
