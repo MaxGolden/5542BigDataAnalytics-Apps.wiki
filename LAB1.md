@@ -34,7 +34,7 @@ object SparkWordCount {
 1. This screenshot is some data from U.Data (Original data file)
 ![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab1/Documentation/screenshot/ori1.png)
 
-2 This is the output with same lines to screenshot 1. And there is perfect output which did not show the Items 2 there.
+2 This is the output with same lines to screenshot 1. And there is perfect output which did not show the line99955 in screenshot.
 ![2](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab1/Documentation/screenshot/output1.png)
 
 3 This is a screenshot of scala code
