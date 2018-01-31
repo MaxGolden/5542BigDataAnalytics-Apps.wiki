@@ -1,4 +1,4 @@
-# Code (SparkWordCount.scala)
+# Code 
 1. Source Code Link： https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/ICE2/Source
 
 
