@@ -35,13 +35,13 @@ object SparkWordCount {
 ## Pictures of this assignment ICP2
 **input**
 
-![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/ICE2/Documentation/imageWord/word4.png)
+![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/ICE2/Documentation/imageWord/word4.png)
 **OutputFile1**
 
-![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/ICE2/Documentation/imageWord/word2.png)
+![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/ICE2/Documentation/imageWord/word2.png)
 **OutputFile2**
 
-![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/ICE2/Documentation/imageWord/word3.png)
+![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/ICE2/Documentation/imageWord/word3.png)
 **Println()**
 
-![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/ICE2/Documentation/imageWord/word1.png)
+![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/ICE2/Documentation/imageWord/word1.png)
