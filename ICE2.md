@@ -1,4 +1,5 @@
-# Code 
+# Welcome to Hongkun Jin ICE2(ICP2) wiki page
+## Code 
 1. Source Code Link： https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/ICE2/Source
 
 
@@ -32,7 +33,7 @@ object SparkWordCount {
 
 }
 
-## Pictures of this assignment ICP2
+### Screenshot of this assignment ICE2
 **input**
 
 ![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE2/Documentation/imageWord/word4.png)
