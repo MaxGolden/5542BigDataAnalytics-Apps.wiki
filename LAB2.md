@@ -83,7 +83,8 @@ Since the video mainframes from the part 1 are not fit in the classification of 
 The source code link is: https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/Lab2/part2/Source
 
 
-# First, we used the most of original code which is random tree classification. We changed the image categories and numclasses to 9, then we run the "ResizingImage" and "IPApp" code.
+# Random Tree
+First, we used the most of original code which is random tree classification. We changed the image categories and numclasses to 9, then we run the "ResizingImage" and "IPApp" code.
 
 Then we got the output:
 matrix output text link is: https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab2/part2/Source/random_tree.txt
@@ -127,10 +128,44 @@ The screenshot is:
 ![2](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab2/part2/Documentation/screenshot/decisionTree.png)
 
 
-And the accuracy of random tree classification for this data is 15.541%
+And the accuracy of random tree classification for this data is 14.527%
 
 # Naive Bayes
+We changed the code to run naive-Bayes classification.
+
+
+import org.apache.spark.mllib.util.MLUtils
+
+
+import org.apache.spark.mllib.classification.{NaiveBayes, NaiveBayesModel}
+
+
+val model = NaiveBayes.train(training, lambda = 1.0, modelType = "multinomial")
+
+
+val predictionAndLabel = test.map(p => (model.predict(p.features), p.label))
+
+
+val accuracy = 1.0 * predictionAndLabel.filter(x => x._1 == x._2).count() / test.count()
+
+
+val nbModel = NaiveBayesModel.load(sc, IPSettings.RANDOM_FOREST_PATH)
+
+
+val nbModel = NaiveBayesModel.load(sc, IPSettings.RANDOM_FOREST_PATH)
+
+
+And we got the output:
+matrix output text link is: https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab2/part2/Source/naive_bayes.txt
+
+The screenshot is:
 ![3](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab2/part2/Documentation/screenshot/Naive_Bayes1.png)
+
+
+And the accuracy of random tree classification for this data is 11.149%
+
+#### Finally, we can see that the random tree classification is best for data2, and it has the accuracy of 15.541%.
+
 
 
 
