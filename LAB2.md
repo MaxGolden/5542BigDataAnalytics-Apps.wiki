@@ -4,7 +4,7 @@
 We selected three basketball videos because our project related to the basketball field.
 
 
-1.The source code link is: https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/Lab2/part1/Source/part1/Clarifai
+The source code link is: https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/Lab2/part1/Source/part1/Clarifai
 
 Then we inputed the first video:
 
@@ -76,6 +76,61 @@ and we have the "competition" on the picture and it also has high possibility of
 And we have the "athlete" on the picture and it also has high possibility of 99.090%.etc. 
 
 All in all, this video is also about basketball competition in a stadium. And all information included in the prediction.
+
+### Part2 Image Classification
+Since the video mainframes from the part 1 are not fit in the classification of part2. So, we decide to use the data from the original folder. Just in order to check our skill of scala spark in these three classification.
+
+The source code link is: https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/Lab2/part2/Source
+
+
+# First, we used the most of original code which is random tree classification. We changed the image categories and numclasses to 9, then we run the "ResizingImage" and "IPApp" code.
+
+Then we got the output:
+matrix output text link is: https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab2/part2/Source/random_tree.txt
+
+The screenshot is:
+![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab2/part2/Documentation/screenshot/imageRandomtree1.png)
+
+Finally, the accuracy of random tree classification for this data is 15.541%
+
+# Decision Tree
+Then we change the code to run the second classification which is decision tree.
+
+The code we revised were:
+
+import org.apache.spark.mllib.tree.DecisionTree
+
+
+import org.apache.spark.mllib.tree.model.DecisionTreeModel
+
+
+import org.apache.spark.mllib.util.MLUtils
+
+
+val model = DecisionTree.trainClassifier(training, numClasses, categoricalFeaturesInfo,
+              impurity, maxDepth, maxBins)
+
+
+val model = DecisionTree.trainClassifier(parsedData, numClasses, categoricalFeaturesInfo, bestimpurity, bestmaxdepth, maxBins)
+
+
+val nbModel = DecisionTreeModel.load(sc, IPSettings.RANDOM_FOREST_PATH)
+
+
+val nbModel = DecisionTreeModel.load(sc, IPSettings.RANDOM_FOREST_PATH)
+
+
+And we got the output:
+matrix output text link is: https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab2/part2/Source/decision_tree.txt
+
+The screenshot is:
+![2](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab2/part2/Documentation/screenshot/decisionTree.png)
+
+
+And the accuracy of random tree classification for this data is 15.541%
+
+# Naive Bayes
+![3](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab2/part2/Documentation/screenshot/Naive_Bayes1.png)
 
 
 
