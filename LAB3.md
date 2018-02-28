@@ -1,4 +1,8 @@
-<a href="http://www.youtube.com/watch?v=n_D8v-5vs28" target="_blank"><imgsrc="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+# Welcome to Hongkun Jin LAB2 wiki page
+#### Team ID: 3-2
 
+## Spark Programming
+Write a spark program for the following Machine Learning Task.   
+Use the project dataset for Image Classification/Object Detection Problem. Handle fuzzy classification/object detection task using at least two classification algorithms (e.g., Decision Tree, Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained. 
 
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+This part is the same as the ICP6, we used our project dataset for Image Classification.
