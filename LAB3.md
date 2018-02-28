@@ -96,9 +96,12 @@ https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Source/I
 https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/LAB3/Source/Image_Detection_Spark_API/image_classification
 
 
-### part(1):Image classification/object detection using Clarifei API https://www.clarifai.com/api 
+### Part(1):Image classification/object detection using Clarifei API https://www.clarifai.com/api 
 #### Design panel:
 ![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/11ASmainpage1.jpg)
+
+#### Change the API_key of mine
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/APIkey.jpg)
 
 This is the main page of the application:
 
