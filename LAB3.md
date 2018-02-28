@@ -1,4 +1,4 @@
-# Welcome to Hongkun Jin LAB2 wiki page
+# Welcome to Hongkun Jin LAB3 wiki page
 #### Team ID: 3-2
 
 ## 1. Spark Programming
@@ -54,32 +54,94 @@ For test data pictures and we got 3 test features: running, dunk and standing.
 We trained the video and we got the features, in the meantime, we still got the video detection from keyframes. 
 
 
-### Image Classification
+### Image Classification(Fuzzy)
 
 ### Decision Tree
 
 
-#### Code link:https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICP6/Source/CS5542-Tutorial3B-SourceCode/ImageClassification/src/main/scala/ImageClassification_DT.scala
+#### Code link:https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Source/Image_Classification_Fuzzy/CS5542-Tutorial3B-SourceCode/ImageClassification/src/main/scala/ImageClassification_DT.scala
 
 
-![8](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICP6/Documentation/Screenshots/imageclassifcation1.jpg)
+![8](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/1dtfuzzy.jpg)
 
-![8](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICP6/Documentation/Screenshots/accuracy1.jpg)
 
 We can see that the accuracy of this decision tree is 1/3. And we also can see the matrix in the resulting picture we posted.
 
 ### Random Forest
 
 
-#### Code link:https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICP6/Source/CS5542-Tutorial3B-SourceCode/ImageClassification/src/main/scala/ImageClassification_RF.scala
+#### Code link:https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Source/Image_Classification_Fuzzy/CS5542-Tutorial3B-SourceCode/ImageClassification/src/main/scala/ImageClassification_RF.scala
 
 
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/2rffuzzy.jpg)
 
-![8](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICP6/Documentation/Screenshots/ic2.jpg)
-
-![8](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICP6/Documentation/Screenshots/accuracy2.jpg)
 
 We got the similar accuracy with the decision tree which is 1/3. The matrix is in the picture.
 
 ## 2. Android Application using Spark API/Clarifai API 
+### I made a video of using all these functions. 
+
+The video link is: https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/androidvideo1.mp4
+
+### Code links:
+#### Android Studio Application Code link:
+https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/LAB3/Source/Android_Studio_Image_Classification/clarifai-android-starter
+
+#### Image Classification(Fuzzy) code link:
+https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Source/Image_Classification_Fuzzy/CS5542-Tutorial3B-SourceCode/ImageClassification/src/main/scala/ImageClassification_DT.scala
+
+https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Source/Image_Classification_Fuzzy/CS5542-Tutorial3B-SourceCode/ImageClassification/src/main/scala/ImageClassification_RF.scala
+
+#### Image Detection using Spark API code link:
+https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/LAB3/Source/Image_Detection_Spark_API/image_classification
+
+
+### part(1):Image classification/object detection using Clarifei API https://www.clarifai.com/api 
+#### Design panel:
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/11ASmainpage1.jpg)
+
+This is the main page of the application:
+
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/3mainpage1.jpg)
+
+Then we can click the button which been showed in the screenshot. And we got next page to select any picture we want.
+
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/4SelectPics1.jpg)
+
+When I finished choosing, the main page will show the detection results by using Clarifai API.
+
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/5result1.jpg)
+
+### Part(2) Image Classification (Fuzzy)
+
+Then we click the buttons "Decision Tree" and "Random Forest", which are the image classification(fuzzy) results we did in last class. From the code, you can see we set the local host which was "192.168.1.183:8081/get_custom"
+
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/add1.jpg)
+
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/add2.jpg)
+
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/6DTfuzzy1.jpg)
+
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/7RFfuzzy1.jpg)
+
+These two screenshots are the results of DT and RF model by using Spark API.
+
+### Part(3) Image Detection(hard part!)
+
+First step: Set the local server.
+
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/8detection1.jpg)
+
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/9ISSsetting.jpg)
+
+Sorry about the Chinese in the screenshot. This is Microsoft Internet Information Services (IIS) to build local server and let other devices to connect.
+
+Then we can click the button at the bottom of the application. And we got the page like the following.
+
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/add3.jpg)
+
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/10android1.jpg)
+
+
+
 
