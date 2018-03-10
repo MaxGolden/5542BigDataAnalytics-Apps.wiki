@@ -32,7 +32,7 @@
 
 ![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICP8/Documentation/Screenshot/mnist2.jpg)
 
-####Like what I mentioned before since the resolution of 28x28 for the image is low that is why the accuracy is only 0.7.
+#### Like what I mentioned before since the resolution of 28x28 for the image is low that is why the accuracy is only 0.7.
 
 ### 2. TensorBoard
 
@@ -53,6 +53,24 @@
 
 ### 3. Compare the Logistic and Softmax Regression.
 
-
+Logistic regression is used to solve binary problems and softmax regression is for multiple classifications.
 
 ### 4. Explain placeholders and feed_dict.
+#### placeholders
+The "placeholder" is a value that we'll input when we ask TensorFlow to run a computation. We want to be able to input any number of MNIST images and represent them as floating-point numbers.
+
+#### feed_dict
+
+
+   for _ in range(1000):
+
+
+     batch_xs, batch_ys = mnist.train.next_batch(100)
+
+
+     sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys})
+
+
+From the code, we get a "batch" of one hundred random data points from our training set. We run train_step feeding in the batches data to replace the placeholders.
+
+
