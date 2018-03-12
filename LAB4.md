@@ -3,7 +3,9 @@
 ### a.Implement linear regression for your project dataset 
 (1)The code link is:https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/Lab4/Source/MINST_Linear_Regression
 
-(2)We changed our project dataset to the MNIST format and then implement the linear regression. The code what we use is based on http://www.xiaoliangbai.com/2017/02/01/tensorflow-applying-linear-regression-on-mnist-dataset
+(2)We changed our project dataset to the MNIST format(see the part b and e) and then implement the linear regression. The code what we use is based on http://www.xiaoliangbai.com/2017/02/01/tensorflow-applying-linear-regression-on-mnist-dataset
+
+![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab4/Documentation/Screenshot_a_b/123.jpg)
 
 ![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab4/Documentation/Screenshot_a_b/lr1.jpg)
 #### We can get the accuracy which is 0.8 after 100 epochs of training.
