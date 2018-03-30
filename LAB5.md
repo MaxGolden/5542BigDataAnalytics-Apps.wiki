@@ -3,16 +3,22 @@
 ### a. Use CNN for your project dataset
 #### The code link is:
 #### In order to use CNN model with our dataset, we changed the image dataset format to MNIST.
+#### The optimizer we use is Adam and the filter size is 32, 64 and 1024.
 
-![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab4/Documentation/Screenshot_a_b/123.jpg)
+![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab5/Documentation/Screenshot/CNN2.jpg)
 
-![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab4/Documentation/Screenshot_a_b/lr1.jpg)
+![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab5/Documentation/Screenshot/CNN.jpg)
 
-#### We can get the accuracy which is 0.88889 after 100 epochs of training.
+#### The accuracy is 0.888889 for CNN model
+
+#### TensorBoard
+![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab5/Documentation/Screenshot/TensorBoard1.jpg)
+
+![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab5/Documentation/Screenshot/TensorBoard2.jpg)
 
 ### b. Plot training cost using Matplotlib in python. 
 #### This is the code about how to use Matplotlib to plot training cost.
-![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab4/Documentation/Screenshot_a_b/plotcode1.jpg)
+![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab5/Documentation/Screenshot/TensorBoard1.jpg)
 #### The results of accuracy and cost value.
 ![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab4/Documentation/Screenshot_a_b/plot1.jpg)
 
