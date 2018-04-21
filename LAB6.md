@@ -14,7 +14,7 @@ https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab6/Source/F
 
 ### 1.1 Image classification/object detection using Clarifei API https://www.clarifai.com/api 
 #### Design panel:
-![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/11ASmainpage1.jpg)
+![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab6/Documentation/Screenshot/AS1.png)
 
 #### Change the API_key of mine
 ![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/APIkey.jpg)
