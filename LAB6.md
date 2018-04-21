@@ -1,11 +1,7 @@
 # Welcome to Hongkun Jin LAB6 wiki page
 #### Team ID: 3-2
 
-## 1. Image classification (fuzzy) and object detection through the Spark API
-This part is the same as the ICP3
-
-### 1.1 Image classification (fuzzy)
-## 2. Android Application using Spark API/Clarifai API 
+## 1. Android Application using Spark API/Clarifai API 
 
 ### Code links:
 #### Android Studio Application Code link:
@@ -16,7 +12,7 @@ https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab6/Source/F
 
 https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab6/Source/Fuzzy/ImageClassification/src/main/scala/ImageClassification_RF.scala
 
-### Part(1):Image classification/object detection using Clarifei API https://www.clarifai.com/api 
+### 1.1 Image classification/object detection using Clarifei API https://www.clarifai.com/api 
 #### Design panel:
 ![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/LAB3/Documentation/Screenshot/11ASmainpage1.jpg)
 
@@ -35,7 +31,7 @@ When I finished choosing, the main page will show the detection results by using
 
 ![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab6/Documentation/Screenshot/Main2.png)
 
-### Part(2) Image Classification (Fuzzy)
+### 1.2 Image Classification (Fuzzy)
 
 Then we click the buttons "Decision Tree" and "Random Forest", which are the image classification(fuzzy) results we did in last class. From the code, you can see we set the local host which was "192.168.1.183:8081/get_custom"
 
@@ -72,7 +68,7 @@ Then we can click the button at the bottom of the application. And we got the pa
 ![9](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/Lab6/Documentation/Screenshot/Flask3.png)
 
 ## 3. Image Classification using Tensorflow Lite
-### For this part, I use many different versions for the TensorFlow Lite, and there is always have the error(INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113) happened. I searched this issue and it was because the android device I used is based on x86, however the TensorFlow lite application is based on the arm64-v8a. Then I have to use arm monitor to use the tensorFlow lite. Then my CPU is not from INTEL, it is a AMD CPU, so, I cannot use the Android Studio device monitor. That is the reason I did not finish the part3.
+### For this part, I use many different versions of the TensorFlow Lite, and there is always have the error(INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113) happened. I searched this issue and it was because the Android device I used is based on x86, however, the TensorFlow lite application is based on the arm64-v8a. Then I have to use arm monitor to use the tensorFlow lite. Then my CPU is not from INTEL, it is an AMD CPU, so, I cannot use the Android Studio device monitor. That is the reason I did not finish the part3.
 
 ### TensorFlow Lite Demo link:
 https://github.com/MaxGolden/5542BigDataAnalytics-Apps/tree/master/Lab6/Source/TensorFlow_lite/tensorflowlite-demo
